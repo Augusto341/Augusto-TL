@@ -1,0 +1,42 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#0a4d9c,#ffffff);
+}
+
+/* MENU */
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+background:#0a4d9c;
+color:white;
+padding:12px 25px;
+border-radius:8px;
+font-weight:bold;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ANIMAÇÃO */
+
+nav ul li a:hover{
+background:#003c7a;
+transform:scale(1.08);
+}
+

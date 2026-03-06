@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Formulário - Loja de Peças</title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background: linear-gradient(135deg,#0f172a,#1e3a8a);
+color:white;
+}
+
+/* caixa do formulário */
+
+.container{
+background:white;
+color:#1e3a8a;
+padding:40px;
+border-radius:12px;
+width:350px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+animation: subir 1s ease;
+}
+
+h1{
+text-align:center;
+margin-bottom:5px;
+}
+
+h2{
+text-align:center;
+margin-bottom:20px;
+color:#2563eb;
+}
+
+/* campos */
+
+input, select, textarea{
+width:100%;
+padding:10px;
+margin-top:5px;
+margin-bottom:15px;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:14px;
+}
+
+/* efeito ao clicar */
+
+input:focus, select:focus, textarea:focus{
+border-color:#2563eb;
+outline:none;
+box-shadow:0 0 5px #93c5fd;
+}
+
+/* botão */
+
+button{
+width:100%;
+padding:12px;
+background:#1e3a8a;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#3b82f6;
+transform:scale(1.03);
+}
+
+/* animação */
+
+@keyframes subir{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Loja de Peças de Carro</h1>
+<h2>Cadastro do Cliente</h2>
+
+<form>
+
+<label>Peças</label>
+<select name="pecas">
+<option>Motor</option>
+<option>Óleo de Motor</option>
+<option>Bateria</option>
+<option>Fusíveis</option>
+<option>Amortecedores</option>
+<option>Jantes</option>
+</select>
+
+<label>Preços</label>
+<select name="precos">
+<option>Motor - 200.000 Kz</option>
+<option>Óleo de Motor - 20.000 Kz</option>
+<option>Bateria - 80.000 Kz</option>
+<option>Fusíveis - 100.000 Kz</option>
+<option>Amortecedores - 160.000 Kz</option>
+<option>Jantes - 150.000 Kz</option>
+</select>
+
+<label>Quantidade</label>
+<input type="number" name="quantidade">
+
+<label>Telefone</label>
+<input type="tel" name="telefone">
+
+<label>Morada</label>
+<input type="text" name="morada">
+
+<label>Data</label>
+<input type="date" name="data">
+
+<label>Nome do Cliente</label>
+<input type="text" name="cliente">
+
+<label>Vendedor</label>
+<select name="vendedor">
+<option>Marcial Mbango</option>
+<option>Augusto Luis Henriques</option>
+<option>Jorge Almeida</option>
+</select>
+
+<label>Reclamação</label>
+<textarea name="obs" rows="3"></textarea>
+
+<button type="submit">Enviar Cadastro</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

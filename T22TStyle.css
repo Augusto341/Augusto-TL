@@ -1,0 +1,105 @@
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background: linear-gradient(135deg,#0f172a,#1e3a8a);
+color:white;
+}
+
+/* topo */
+
+.topo{
+text-align:center;
+padding:30px;
+background:rgba(0,0,0,0.3);
+animation: aparecer 1s ease;
+}
+
+.btn-voltar{
+background:white;
+color:#1e3a8a;
+padding:10px 20px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn-voltar:hover{
+background:#3b82f6;
+color:white;
+}
+
+
+/* conteúdo */
+
+.conteudo-css{
+max-width:900px;
+margin:auto;
+padding:40px;
+animation: subir 1.2s ease;
+}
+
+.titulo-css{
+font-size:32px;
+margin-bottom:10px;
+color:#93c5fd;
+}
+
+.subtitulo{
+margin-top:40px;
+color:#bfdbfe;
+}
+
+.descricao{
+margin-bottom:30px;
+opacity:0.9;
+}
+
+
+/* exemplos em azul */
+
+.exemplo{
+background:white;
+color:#1e3a8a;
+padding:20px;
+border-radius:10px;
+margin-top:15px;
+font-family: monospace;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+.exemplo:hover{
+transform:scale(1.03);
+}
+
+
+/* lista */
+
+.lista-css li{
+margin:10px 0;
+}
+
+
+/* animações */
+
+@keyframes aparecer{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+@keyframes subir{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}

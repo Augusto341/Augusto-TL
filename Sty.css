@@ -1,0 +1,137 @@
+
+header{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+padding:20px 60px;
+background:#0d6efd;
+color:white;
+text-align:center;
+}
+.topo{
+text-align:center;
+background:#0d6efd;
+color:white;
+padding:20px;
+}
+nav{
+margin-top:10px;
+}
+nav{
+margin-top:10px;
+}/* AREA DO FORMULARIO */
+
+.form-section{
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:80vh;
+background:linear-gradient(135deg,#0d6efd,#4da3ff);
+animation:fadePage 1s ease;
+}
+
+/* CAIXA DO FORM */
+
+.form-container{
+background:white;
+padding:40px;
+border-radius:12px;
+width:700px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+animation:slideUp 1s ease;
+}
+
+.form-container h2{
+text-align:center;
+color:#0d6efd;
+margin-bottom:25px;
+}
+
+/* GRID FORM */
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+/* CAMPOS */
+
+.campo{
+display:flex;
+flex-direction:column;
+}
+
+.campo label{
+font-weight:bold;
+color:#0d6efd;
+margin-bottom:5px;
+}
+
+.campo input{
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+transition:0.3s;
+}
+
+/* EFEITO AO CLICAR */
+
+.campo input:focus{
+border-color:#0d6efd;
+box-shadow:0 0 8px rgba(13,110,253,0.3);
+outline:none;
+}
+
+/* BOTÃO */
+
+.btn-enviar{
+margin-top:20px;
+padding:14px;
+width:100%;
+background:#0d6efd;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+/* ANIMAÇÃO BOTÃO */
+
+.btn-enviar:hover{
+background:#084298;
+transform:scale(1.05);
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ANIMAÇÕES */
+
+@keyframes slideUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes fadePage{
+
+from{
+opacity:0;
+}
+
+to{
+opacity:1;
+}
+
+}

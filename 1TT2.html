@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tabela de Preços</title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background: linear-gradient(135deg,#0f172a,#1e3a8a);
+color:white;
+}
+
+/* container */
+
+.container{
+text-align:center;
+animation: subir 1.2s ease;
+}
+
+h2{
+margin-bottom:25px;
+font-size:32px;
+color:#93c5fd;
+}
+
+/* tabela */
+
+table{
+border-collapse: collapse;
+background:white;
+color:#1e3a8a;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* cabeçalho */
+
+th{
+background:#1e3a8a;
+color:white;
+padding:15px;
+font-size:16px;
+}
+
+/* células */
+
+td{
+padding:12px 18px;
+border-bottom:1px solid #ddd;
+}
+
+/* efeito hover */
+
+tr:hover{
+background:#dbeafe;
+transform:scale(1.01);
+transition:0.3s;
+}
+
+/* animação */
+
+@keyframes subir{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Tabela de Preços das Peças Automóveis</h2>
+
+<table>
+
+<tr>
+<th>Peça</th>
+<th>Quantidade</th>
+<th>Preço Unitário</th>
+<th>Categoria</th>
+<th>Disponibilidade</th>
+</tr>
+
+<tr>
+<td>Motor</td>
+<td>20</td>
+<td>200.000 Kz</td>
+<td>Motor</td>
+<td>Em stock</td>
+</tr>
+
+<tr>
+<td>Óleo do Motor</td>
+<td>15</td>
+<td>20.000 Kz</td>
+<td>Lubrificação</td>
+<td>Em stock</td>
+</tr>
+
+<tr>
+<td>Bateria</td>
+<td>10</td>
+<td>80.000 Kz</td>
+<td>Elétrico</td>
+<td>Limitado</td>
+</tr>
+
+<tr>
+<td>Fusíveis</td>
+<td>30</td>
+<td>100.000 Kz</td>
+<td>Elétrico</td>
+<td>Em stock</td>
+</tr>
+
+<tr>
+<td>Amortecedores</td>
+<td>25</td>
+<td>160.000 Kz</td>
+<td>Suspensão</td>
+<td>Em stock</td>
+</tr>
+
+<tr>
+<td>Jantes</td>
+<td>50</td>
+<td>150.000 Kz</td>
+<td>Rodas</td>
+<td>Em stock</td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>
